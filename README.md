@@ -138,7 +138,7 @@ A sanitized version of the full comparative research report is provided at:
 
 [`docs/ABSA_Comparative_Study_Report.pdf`](docs/ABSA_Comparative_Study_Report.pdf)
 
-Course-administration content, personal identifiers, and unrelated assessment material have been removed.
+Personal identifiers, and unrelated assessment material have been removed.
 
 ## Source Code and Authorship
 
